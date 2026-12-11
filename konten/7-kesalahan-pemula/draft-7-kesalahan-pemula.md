@@ -1,13 +1,15 @@
 # Draf konten — 7 Kesalahan Pemula di NIKKE
-Nikke Eden Indonesia (NEID) — Instagram carousel, 8 slide, 1080x1350 (4:5)
-Status: draf teks, belum render slide 2-8, belum posting, butuh review Alan
-Slide 1 sudah final v3: `slide-1-cover-final-v3.png`
+Nikke Eden Indonesia (NEID) — Instagram carousel, 9 slide, 1080x1350 (4:5)
+Status: FINISH, dinyatakan Alan 10 Des 2026 19:27 WIB — tidak direvisi lagi.
+Belum posting, butuh review admin.
+Final: slide 1 v3, slide 2–3 v2, slide 4 v3, slide 5–8 v2, slide 9 v3 (penutup + QR WhatsApp).
+Catatan: Revisi slide 2 (jalur SR → SSR, koreksi Angga) diterapkan 11 Des 2026 atas persetujuan Alan. Final: slide 1 v3, slide 2 v3, slide 3 v2, slide 4 v3, slide 5–8 v2, slide 9 v3.
 
 ## Prinsip yang dipakai
 - Bahasa: humanizer. Kalimat pendek dan plain, istilah game dijelaskan pas pertama muncul, tanpa bold di tiap label, tanpa pola "Yang benar:" yang ngulang, tanpa penutup yang ngulang-ngulang.
 - Visual anti-slop: tanpa generate gambar AI dari nol, apalagi berhak cipta. Pakai official art / screenshot in-game utuh, wajah tidak ketutup teks. Jangan pakai template yang sama di 8 slide, palet ngikutin isi tiap slide. Tanpa gradient ungu-biru generik dan glow berlebihan. Teks di gambar dikit aja, yang panjang di caption.
 - Verifikasi: tiap klaim dicek silang minimal 2 sumber, dicek 9 Des 2026. Sumber utama tetap resmi / in-game, NikkeHub hanya pembanding.
-- Struktur: 8 slide, tanpa slide penutup. Ajakan di caption. Tanpa nomor slide, tanpa kata "geser". Logo final NEID wajib ada, nama "NIKKE EDEN INDONESIA (NEID)" wajib ada. Tanpa logo Seiyuu.
+- Struktur: 9 slide, termasuk slide penutup (slide 9: ajakan join komunitas + QR WhatsApp; URL WhatsApp tidak ditulis sebagai teks di slide). Tanpa nomor slide, tanpa kata "geser". Logo final NEID wajib ada, nama "NIKKE EDEN INDONESIA (NEID)" wajib ada. Tanpa logo Seiyuu.
 - Logo yang dipakai: `logo/logo-neid.png` (file ZIP Alan, 1024x1024 RGBA transparan). D di logo itu transparan, bukan putih, jadi jangan taruh elemen warna di belakang baris teks logo. Bulet kuning di slide 1 sudah digeser ke bawah (top 195) supaya tidak menyentuh logo.
 
 ## Slide 1 — Cover (sudah final v3)
@@ -19,7 +21,7 @@ Kredit: Art: GODDESS OF VICTORY: NIKKE © Shift Up / Level Infinite - via IGDB
 ## Slide 2 — Kesalahan 1
 Judul: Langsung naikin level SSR
 Isi: SSR butuh kembarannya buat naik level. Kalau nggak dapat, levelnya mentok di situ-situ aja.
-Naikin 5 SR dulu sampai level 160, SR gampang dapat kembarannya. SSR kesayanganmu masukin ke Synchro Device, nanti levelnya ikut naik sendiri. Synchro kebuka setelah Chapter 4 Stage 15.
+Naikin 5 SR dulu sampai level 160, SR gampang dapat kembarannya. Tapi SR mentok di 160, nggak bisa Breakthrough. Buat tembus ke 200, lanjutin pakai SSR. SSR kesayanganmu masukin ke Synchro Device, nanti levelnya ikut naik sendiri. Synchro kebuka setelah Chapter 4 Stage 15.
 Visual yang disarankan: screenshot in-game Synchro Device, atau official art SSR. Jangan generate art baru.
 Palet yang disarankan: ikut warna karakter / elemen di visual yang dipakai, bukan template cover.
 
